@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff5e8">
+  <title>A birthday surprise for Yashu</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="scene">
+    <div class="confetti confetti-one" aria-hidden="true">✦</div>
+    <div class="confetti confetti-two" aria-hidden="true">♥</div>
+    <div class="confetti confetti-three" aria-hidden="true">✿</div>
+    <div class="confetti confetti-four" aria-hidden="true">✦</div>
+
+    <header class="intro">
+      <p class="eyebrow">A little surprise for someone special</p>
+      <h1>Happy birthday, <span>Yashu!</span></h1>
+      <p class="hint" id="hint">You've got a special delivery! Tap the mailbox.</p>
+    </header>
+
+    <section class="delivery" aria-label="Birthday card delivery">
+      <button class="mailbox" id="mailbox" type="button" aria-label="Open the mailbox">
+        <span class="mailbox-post" aria-hidden="true"></span>
+        <span class="mailbox-body" aria-hidden="true">
+          <span class="mailbox-top"></span>
+          <span class="mailbox-slot"></span>
+          <span class="mailbox-flag"></span>
+          <span class="mailbox-smile">♥</span>
+        </span>
+        <span class="mailbox-base" aria-hidden="true"></span>
+      </button>
+
+      <button class="envelope" id="envelope" type="button" aria-label="Open your birthday letter" hidden>
+        <span class="envelope-heart" aria-hidden="true">♥</span>
+        <span class="envelope-label">For Yashu</span>
+      </button>
+    </section>
+
+    <section class="letter-card" id="letter-card" aria-labelledby="letter-title" hidden>
+      <button class="close-letter" id="close-letter" type="button" aria-label="Close the birthday letter">×</button>
+      <div class="letter-heading" aria-hidden="true">✿ <span>✦</span> ✿</div>
+      <p class="eyebrow">To my wonderful sister</p>
+      <h2 id="letter-title">Happy Birthday, Yashu!</h2>
+      <div class="message">
+        <p>To Gattu</p>
+        <p></p>Happiest Birthday my bbg! I hope you have an amazing year ahead, keep smiling, keep growing, and never loose your smile and enthusiasm . 
+      Keep creating, keep learning. I love you a lot boo. never let the fire and shine inside you dim. stay happy, stay healthy. Once again, Happiest Birthday
+    my best christmas present, Yashu. ( grammar ko ignore karo)</p>
+        <p class="sign-off">Love you lots! <span>♥</span></p>
+      </div>
+      <h3>A few favorite memories</h3>
+      <p class="photo-tip"></p>
+      <div class="photo-grid">
+        <label class="photo-slot">
+          <input class="photo-input" type="file" accept="image/*" aria-label="Choose the first memory photo">
+          <span class="photo-placeholder"><span aria-hidden="true">📷</span><span>Add a photo</span></span>
+          <img alt="First favorite memory" hidden>
+        </label>
+        <label class="photo-slot">
+          <input class="photo-input" type="file" accept="image/*" aria-label="Choose the second memory photo">
+          <span class="photo-placeholder"><span aria-hidden="true">🌷</span><span>Add a photo</span></span>
+          <img alt="Second favorite memory" hidden>
+        </label>
+        <label class="photo-slot">
+          <input class="photo-input" type="file" accept="image/*" aria-label="Choose the third memory photo">
+          <span class="photo-placeholder"><span aria-hidden="true">✨</span><span>Add a photo</span></span>
+          <img alt="Third favorite memory" hidden>
+        </label>
+      </div>
+      <p class="birthday-footer">Today is all about you <span aria-hidden="true">🎂</span></p>
+    </section>
+  </main>
+</body>
+</html>
